@@ -154,7 +154,7 @@ I'd love to exchange ideas, learn from others, and create something interesting 
 
 📩 **Business inquiries & collaborations:**
 
-[Contact me via Gmail](mailto:YOUR_EMAIL@gmail.com)
+[![Gmail](https://img.shields.io/badge/CONTACT_ME-F5B8C6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akichigo2831@gmail.com)
 
 ---
 
