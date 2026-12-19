@@ -1,11 +1,11 @@
 
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Rin's Banner">
+  <img src="./Banner.png" width="100%" alt="Lin's Banner">
 </div>
 
 <div align="center">
 
-# Hi there, I'm Rin! 🐾
+# Hi there, I'm Lin! 🐾
 
 **Guitarist by profession, developer by curiosity.**
 
