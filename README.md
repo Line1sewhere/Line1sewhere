@@ -1,5 +1,9 @@
 
 <div align="center">
+  <img src="./banner.png" width="100%" alt="Rin's Banner">
+</div>
+
+<div align="center">
 
 # Hi there, I'm Rin! 🐾
 
